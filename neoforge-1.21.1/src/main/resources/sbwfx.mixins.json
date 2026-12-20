@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.sbwfx.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "TextureBrightnessHandlerMixin",
+    "ParticleToolMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
